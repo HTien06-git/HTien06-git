@@ -1,47 +1,22 @@
 {
-  "generatedAt": "2026-12-20T11:30:19.935Z",
+  "generatedAt": "2026-12-20T11:31:10.336Z",
   "dataSource": "github-graphql",
   "isSampleData": false,
   "username": "HTien06-git",
   "publicEmail": "truonghoangtien90@gmail.com",
   "stats": {
-    "commits": 74,
+    "commits": 75,
     "prs": 0,
     "issues": 0,
     "stars": 0,
     "followers": 0,
-    "repos": 9
+    "repos": 1
   },
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 3246281,
-      "percent": 62.6
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 1187636,
-      "percent": 22.9
-    },
-    {
-      "name": "CSS",
-      "bytes": 266381,
-      "percent": 5.1
-    },
-    {
-      "name": "Python",
-      "bytes": 239824,
-      "percent": 4.6
-    },
-    {
-      "name": "HTML",
-      "bytes": 213014,
-      "percent": 4.1
-    },
-    {
-      "name": "PLpgSQL",
-      "bytes": 26536,
-      "percent": 0.5
+      "bytes": 60886,
+      "percent": 100
     }
   ],
   "calendar": {
@@ -1936,18 +1911,18 @@
       [
         {
           "date": "2026-12-20",
-          "count": 0,
-          "level": 0
+          "count": 2,
+          "level": 4
         }
       ]
     ],
-    "totalContributions": 74,
-    "currentStreak": 0,
+    "totalContributions": 76,
+    "currentStreak": 1,
     "longestStreak": 2,
     "bestWeekday": "Sat",
     "bestWeekdayCount": 55,
     "weekdayTotals": [
-      19,
+      21,
       0,
       0,
       0,
@@ -2014,7 +1989,7 @@
       {
         "month": "12",
         "label": "Dec",
-        "count": 74
+        "count": 76
       }
     ]
   },
@@ -2061,8 +2036,8 @@
         "AI",
         "Vercel"
       ],
-      "stars": 0,
-      "forks": 0
+      "stars": null,
+      "forks": null
     },
     {
       "id": "biet-doi-dtra-so",
