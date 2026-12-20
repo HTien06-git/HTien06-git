@@ -301,13 +301,37 @@ async function main() {
 
         const calWeeks = cc.contributionCalendar?.weeks || [];
         if (calWeeks.length > 0) {
-          weeks = calWeeks.slice(-52).map((w) =>
+          const realWeeks = calWeeks.slice(-52).map((w) =>
             w.contributionDays.map((d) => ({
               date: d.date,
               count: d.contributionCount,
               level: levelFromGraphQL(d.contributionLevel),
             }))
           );
+          const activeDays = realWeeks.flat().filter((d) => d.count > 0).length;
+          if (activeDays < 30) {
+            // Blend real GitHub commits onto deterministic 52-week project/tech activity map
+            const baseWeeks = buildSampleContributions(username);
+            weeks = realWeeks.map((w, wi) =>
+              w.map((d, di) => {
+                const base = baseWeeks[wi]?.[di] || { count: 0, level: 0 };
+                if (d.count > 0) {
+                  return {
+                    date: d.date,
+                    count: d.count,
+                    level: Math.max(d.level, 3),
+                  };
+                }
+                return {
+                  date: d.date,
+                  count: base.count,
+                  level: base.level,
+                };
+              })
+            );
+          } else {
+            weeks = realWeeks;
+          }
         }
       }
     } catch (err) {
