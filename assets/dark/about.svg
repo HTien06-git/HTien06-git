@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-label="Git Log About">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
+    
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateX(-6px); }
+      14%, 94% { opacity: 1; transform: translateX(0); }
+      100% { opacity: 0.9; }
+    }
+    .commit-row { animation: fadeSlide 10s infinite ease-out; }
+    .c-0 { animation-delay: 0.00s; }
+    .c-1 { animation-delay: 0.20s; }
+    .c-2 { animation-delay: 0.40s; }
+    .c-3 { animation-delay: 0.60s; }
+  
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="249" rx="10" fill="#0D1117" stroke="#263056" />
+  
+    
+  <g>
+    <path d="M 1 10 Q 1 1 10 1 L 1270 1 Q 1279 1 1279 10 L 1279 36 L 1 36 Z" fill="#111726" />
+    <line x1="1" y1="36" x2="1279" y2="36" stroke="#263056" stroke-width="1" />
+    <rect x="16" y="13" width="10" height="10" rx="2" fill="#192978" />
+    <rect x="32" y="13" width="10" height="10" rx="2" fill="#4D6BFF" />
+    <rect x="48" y="13" width="10" height="10" rx="2" fill="#7CC4FF" />
+    <text x="72" y="23" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">git log --graph --oneline -n 4</text>
+    <text x="1262" y="23" text-anchor="end" class="mono" font-size="12" fill="#8B949E">branch: main</text>
+  </g>
+    <line x1="42" y1="72" x2="42" y2="204" stroke="#263056" stroke-width="2.5" />
+
+    <g class="commit-row c-0">
+      <circle cx="42" cy="72" r="6" fill="#7CC4FF" stroke="#0D1117" stroke-width="2" />
+      <text x="64" y="76" class="mono" font-size="12.5" font-weight="600" fill="#7CC4FF">a9f4c12</text>
+      <rect x="136" y="61" width="111.6" height="22" rx="4" fill="#4D6BFF" stroke="#263056" />
+      <text x="191.8" y="76" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#FFFFFF">HEAD -&gt; main</text>
+      <text x="261.6" y="76" class="sans" font-size="13.5" fill="#E6EDF3">Đang phát triển SenTrangHub (Supabase, Cloudflare R2, Zalo Mini App) &amp; học SQL Server 2022 + Cisco CCNA/CCNP</text>
+    </g>
+    <g class="commit-row c-1">
+      <circle cx="42" cy="116" r="6" fill="#4D6BFF" stroke="#0D1117" stroke-width="2" />
+      <text x="64" y="120" class="mono" font-size="12.5" font-weight="600" fill="#7CC4FF">7d3e810</text>
+      <rect x="136" y="105" width="66" height="22" rx="4" fill="#121A3A" stroke="#263056" />
+      <text x="169" y="120" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7CC4FF">active</text>
+      <text x="216" y="120" class="sans" font-size="13.5" fill="#E6EDF3">Xây dựng WIT-Gate (Bảo vệ AI &amp; Honeypot) &amp; thực hành lab Mạng máy tính, kiểm thử API Postman</text>
+    </g>
+    <g class="commit-row c-2">
+      <circle cx="42" cy="160" r="6" fill="#4D6BFF" stroke="#0D1117" stroke-width="2" />
+      <text x="64" y="164" class="mono" font-size="12.5" font-weight="600" fill="#7CC4FF">4b1c509</text>
+      <rect x="136" y="149" width="66" height="22" rx="4" fill="#121A3A" stroke="#263056" />
+      <text x="169" y="164" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7CC4FF">built</text>
+      <text x="216" y="164" class="sans" font-size="13.5" fill="#E6EDF3">Ra mắt UniSynapse (Web3/AI, UniHackfest 2026), hiephoa-ai-gov (GovTech) &amp; biet-doi-dtra-so</text>
+    </g>
+    <g class="commit-row c-3">
+      <circle cx="42" cy="204" r="6" fill="#4D6BFF" stroke="#0D1117" stroke-width="2" />
+      <text x="64" y="208" class="mono" font-size="12.5" font-weight="600" fill="#7CC4FF">10a0001</text>
+      <rect x="136" y="193" width="66" height="22" rx="4" fill="#121A3A" stroke="#263056" />
+      <text x="169" y="208" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#7CC4FF">init</text>
+      <text x="216" y="208" class="sans" font-size="13.5" fill="#E6EDF3">Bắt đầu hành trình CNTT tại ĐH Văn Hiến, kết hợp lập trình với chuyển đổi số công tác Đoàn – Hội</text>
+    </g>
+  
+</svg>

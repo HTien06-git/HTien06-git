@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="68" viewBox="0 0 308 68" role="img" aria-label="Demo GovTech">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
+    
+  </style>
+  <rect x="0.5" y="0.5" width="307" height="67" rx="10" fill="#0D1117" stroke="#263056" />
+  
+    <rect x="14" y="16" width="36" height="36" rx="7" fill="#121A3A" stroke="#263056" />
+    <svg x="21" y="23" width="22" height="22" viewBox="0 0 24 24">
+      <path d="M12 2L3 6.5v2h18v-2L12 2zm-7 8.5v7h2.5v-7H5zm5.75 0v7h2.5v-7h-2.5zm5.75 0v7H19v-7h-2.5zM3 19.5V21h18v-1.5H3z" fill="#4D6BFF" />
+    </svg>
+    <text x="62" y="31" class="mono" font-size="14" font-weight="700" fill="#E6EDF3">Demo GovTech</text>
+    <text x="62" y="49" class="mono" font-size="11.5" fill="#8B949E">hiephoa-ai-gov</text>
+    <rect x="282" y="29" width="8" height="8" rx="1.5" fill="#7CC4FF" />
+  
+</svg>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="290" viewBox="0 0 630 290" role="img" aria-label="Git Stats">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
+    
+    @keyframes sqUp {
+      0% { opacity: 0.15; }
+      18%, 94% { opacity: 1; }
+      100% { opacity: 0.85; }
+    }
+    .bar-sq { animation: sqUp 10s infinite ease-out; }
+    .b-0-0 { animation-delay: 0.00s; }
+    .b-0-1 { animation-delay: 0.05s; }
+    .b-0-2 { animation-delay: 0.10s; }
+    .b-0-3 { animation-delay: 0.15s; }
+    .b-0-4 { animation-delay: 0.20s; }
+    .b-0-5 { animation-delay: 0.25s; }
+    .b-0-6 { animation-delay: 0.30s; }
+    .b-0-7 { animation-delay: 0.35s; }
+    .b-0-8 { animation-delay: 0.40s; }
+    .b-0-9 { animation-delay: 0.45s; }
+    .b-1-0 { animation-delay: 0.12s; }
+    .b-1-1 { animation-delay: 0.17s; }
+    .b-1-2 { animation-delay: 0.22s; }
+    .b-1-3 { animation-delay: 0.27s; }
+    .b-1-4 { animation-delay: 0.32s; }
+    .b-1-5 { animation-delay: 0.37s; }
+    .b-1-6 { animation-delay: 0.42s; }
+    .b-1-7 { animation-delay: 0.47s; }
+    .b-1-8 { animation-delay: 0.52s; }
+    .b-1-9 { animation-delay: 0.57s; }
+    .b-2-0 { animation-delay: 0.24s; }
+    .b-2-1 { animation-delay: 0.29s; }
+    .b-2-2 { animation-delay: 0.34s; }
+    .b-2-3 { animation-delay: 0.39s; }
+    .b-2-4 { animation-delay: 0.44s; }
+    .b-2-5 { animation-delay: 0.49s; }
+    .b-2-6 { animation-delay: 0.54s; }
+    .b-2-7 { animation-delay: 0.59s; }
+    .b-2-8 { animation-delay: 0.64s; }
+    .b-2-9 { animation-delay: 0.69s; }
+    .b-3-0 { animation-delay: 0.36s; }
+    .b-3-1 { animation-delay: 0.41s; }
+    .b-3-2 { animation-delay: 0.46s; }
+    .b-3-3 { animation-delay: 0.51s; }
+    .b-3-4 { animation-delay: 0.56s; }
+    .b-3-5 { animation-delay: 0.61s; }
+    .b-3-6 { animation-delay: 0.66s; }
+    .b-3-7 { animation-delay: 0.71s; }
+    .b-3-8 { animation-delay: 0.76s; }
+    .b-3-9 { animation-delay: 0.81s; }
+    .b-4-0 { animation-delay: 0.48s; }
+    .b-4-1 { animation-delay: 0.53s; }
+    .b-4-2 { animation-delay: 0.58s; }
+    .b-4-3 { animation-delay: 0.63s; }
+    .b-4-4 { animation-delay: 0.68s; }
+    .b-4-5 { animation-delay: 0.73s; }
+    .b-4-6 { animation-delay: 0.78s; }
+    .b-4-7 { animation-delay: 0.83s; }
+    .b-4-8 { animation-delay: 0.88s; }
+    .b-4-9 { animation-delay: 0.93s; }
+  
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="289" rx="10" fill="#FFFFFF" stroke="#D0D7DE" />
+  
+    
+  <g>
+    <path d="M 1 10 Q 1 1 10 1 L 620 1 Q 629 1 629 10 L 629 36 L 1 36 Z" fill="#F6F8FA" />
+    <line x1="1" y1="36" x2="629" y2="36" stroke="#D0D7DE" stroke-width="1" />
+    <rect x="16" y="13" width="10" height="10" rx="2" fill="#B3C2FF" />
+    <rect x="32" y="13" width="10" height="10" rx="2" fill="#1A1AFF" />
+    <rect x="48" y="13" width="10" height="10" rx="2" fill="#0E0EA8" />
+    <text x="72" y="23" class="mono" font-size="13" font-weight="600" fill="#1F2328">git stats --summary</text>
+    <text x="612" y="23" text-anchor="end" class="mono" font-size="12" fill="#656D76">live github</text>
+  </g>
+    <rect x="68" y="220" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-0-0" />
+<rect x="68" y="204" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-0-1" />
+<rect x="68" y="188" width="46" height="12" rx="2.5" fill="#B3C2FF" class="bar-sq b-0-2" />
+<rect x="68" y="172" width="46" height="12" rx="2.5" fill="#B3C2FF" class="bar-sq b-0-3" />
+<rect x="68" y="156" width="46" height="12" rx="2.5" fill="#6680FF" class="bar-sq b-0-4" />
+<rect x="68" y="140" width="46" height="12" rx="2.5" fill="#6680FF" class="bar-sq b-0-5" />
+<rect x="68" y="124" width="46" height="12" rx="2.5" fill="#1A1AFF" class="bar-sq b-0-6" />
+<rect x="68" y="108" width="46" height="12" rx="2.5" fill="#1A1AFF" class="bar-sq b-0-7" />
+<rect x="68" y="92" width="46" height="12" rx="2.5" fill="#0E0EA8" class="bar-sq b-0-8" />
+<rect x="68" y="76" width="46" height="12" rx="2.5" fill="#0E0EA8" class="bar-sq b-0-9" />
+<text x="91" y="68" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0E0EA8">74</text><text x="91" y="256" text-anchor="middle" class="mono" font-size="12" fill="#656D76">Commits</text><rect x="178" y="220" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-1-0" />
+<rect x="178" y="204" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="188" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="172" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="156" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="140" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="124" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="108" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="92" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="178" y="76" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<text x="201" y="212" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0E0EA8">0</text><text x="201" y="256" text-anchor="middle" class="mono" font-size="12" fill="#656D76">PRs</text><rect x="288" y="220" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-2-0" />
+<rect x="288" y="204" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="188" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="172" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="156" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="140" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="124" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="108" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="92" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="288" y="76" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<text x="311" y="212" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0E0EA8">0</text><text x="311" y="256" text-anchor="middle" class="mono" font-size="12" fill="#656D76">Issues</text><rect x="398" y="220" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-3-0" />
+<rect x="398" y="204" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="188" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="172" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="156" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="140" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="124" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="108" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="92" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="398" y="76" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<text x="421" y="212" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0E0EA8">0</text><text x="421" y="256" text-anchor="middle" class="mono" font-size="12" fill="#656D76">Stars</text><rect x="508" y="220" width="46" height="12" rx="2.5" fill="#E6EBFF" class="bar-sq b-4-0" />
+<rect x="508" y="204" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="188" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="172" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="156" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="140" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="124" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="108" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="92" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<rect x="508" y="76" width="46" height="12" rx="2.5" fill="#EFF2F7" class="" />
+<text x="531" y="212" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#0E0EA8">0</text><text x="531" y="256" text-anchor="middle" class="mono" font-size="12" fill="#656D76">Followers</text>
+  
+</svg>

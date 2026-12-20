@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="176" viewBox="0 0 630 176" role="img" aria-label="SenTrangHub">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
+    
+    @keyframes pulseSq {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .proj-sq { animation: pulseSq 4s infinite ease-in-out; }
+  
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="175" rx="10" fill="#0D1117" stroke="#263056" />
+  
+    <rect x="16" y="18" width="8" height="8" rx="1.5" fill="#4D6BFF" class="proj-sq" />
+    <rect x="26" y="18" width="8" height="8" rx="1.5" fill="#7CC4FF" class="proj-sq" />
+    <text x="44" y="27" class="mono" font-size="16" font-weight="700" fill="#E6EDF3">SenTrangHub</text>
+    <text x="608" y="27" text-anchor="end" class="mono" font-size="12" font-weight="600" fill="#7CC4FF">↗ Live</text>
+
+    <line x1="20" y1="42" x2="610" y2="42" stroke="#263056" stroke-width="1" />
+
+    <text x="24" y="68" class="sans" font-size="13.5" fill="#8B949E">Nền tảng quản lý thành viên &amp; hoạt động CLB tình nguyện</text>
+    <text x="24" y="90" class="sans" font-size="13.5" fill="#8B949E">Sen Trắng (Zalo Mini App)</text>
+
+    
+      <rect x="24" y="138" width="80" height="22" rx="5" fill="#121A3A" stroke="#263056" />
+      <text x="64" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7CC4FF">Supabase</text>
+    
+      <rect x="112" y="138" width="117.5" height="22" rx="5" fill="#121A3A" stroke="#263056" />
+      <text x="170.75" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7CC4FF">Cloudflare R2</text>
+    
+      <rect x="237.5" y="138" width="65" height="22" rx="5" fill="#121A3A" stroke="#263056" />
+      <text x="270" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#7CC4FF">Vercel</text>
+    
+
+    <circle cx="534" cy="149" r="5" fill="#3178C6" />
+    <text x="545" y="153" class="mono" font-size="11.5" fill="#8B949E">TypeScript</text>
+  
+</svg>

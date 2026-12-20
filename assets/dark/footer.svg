@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="114" viewBox="0 0 1280 114" role="img" aria-label="Footer">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; transition: none !important; opacity: 1 !important; }
+    }
+    
+    @keyframes progFill {
+      0% { opacity: 0.12; }
+      18%, 94% { opacity: 1; }
+      100% { opacity: 0.85; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .prog-sq { animation: progFill 10s infinite ease-out; }
+    .cursor { animation: cursorBlink 1.1s infinite; }
+    .p-0 { animation-delay: 0.000s; }
+    .p-1 { animation-delay: 0.035s; }
+    .p-2 { animation-delay: 0.070s; }
+    .p-3 { animation-delay: 0.105s; }
+    .p-4 { animation-delay: 0.140s; }
+    .p-5 { animation-delay: 0.175s; }
+    .p-6 { animation-delay: 0.210s; }
+    .p-7 { animation-delay: 0.245s; }
+    .p-8 { animation-delay: 0.280s; }
+    .p-9 { animation-delay: 0.315s; }
+    .p-10 { animation-delay: 0.350s; }
+    .p-11 { animation-delay: 0.385s; }
+    .p-12 { animation-delay: 0.420s; }
+    .p-13 { animation-delay: 0.455s; }
+    .p-14 { animation-delay: 0.490s; }
+    .p-15 { animation-delay: 0.525s; }
+    .p-16 { animation-delay: 0.560s; }
+    .p-17 { animation-delay: 0.595s; }
+    .p-18 { animation-delay: 0.630s; }
+    .p-19 { animation-delay: 0.665s; }
+    .p-20 { animation-delay: 0.700s; }
+    .p-21 { animation-delay: 0.735s; }
+    .p-22 { animation-delay: 0.770s; }
+    .p-23 { animation-delay: 0.805s; }
+    .p-24 { animation-delay: 0.840s; }
+    .p-25 { animation-delay: 0.875s; }
+    .p-26 { animation-delay: 0.910s; }
+    .p-27 { animation-delay: 0.945s; }
+    .p-28 { animation-delay: 0.980s; }
+    .p-29 { animation-delay: 1.015s; }
+    .p-30 { animation-delay: 1.050s; }
+    .p-31 { animation-delay: 1.085s; }
+    .p-32 { animation-delay: 1.120s; }
+    .p-33 { animation-delay: 1.155s; }
+    .p-34 { animation-delay: 1.190s; }
+    .p-35 { animation-delay: 1.225s; }
+    .p-36 { animation-delay: 1.260s; }
+    .p-37 { animation-delay: 1.295s; }
+    .p-38 { animation-delay: 1.330s; }
+    .p-39 { animation-delay: 1.365s; }
+    .p-40 { animation-delay: 1.400s; }
+    .p-41 { animation-delay: 1.435s; }
+    .p-42 { animation-delay: 1.470s; }
+    .p-43 { animation-delay: 1.505s; }
+    .p-44 { animation-delay: 1.540s; }
+    .p-45 { animation-delay: 1.575s; }
+    .p-46 { animation-delay: 1.610s; }
+    .p-47 { animation-delay: 1.645s; }
+  
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="113" rx="10" fill="#0D1117" stroke="#263056" />
+  
+    
+  <g>
+    <path d="M 1 10 Q 1 1 10 1 L 1270 1 Q 1279 1 1279 10 L 1279 36 L 1 36 Z" fill="#111726" />
+    <line x1="1" y1="36" x2="1279" y2="36" stroke="#263056" stroke-width="1" />
+    <rect x="16" y="13" width="10" height="10" rx="2" fill="#192978" />
+    <rect x="32" y="13" width="10" height="10" rx="2" fill="#4D6BFF" />
+    <rect x="48" y="13" width="10" height="10" rx="2" fill="#7CC4FF" />
+    <text x="72" y="23" class="mono" font-size="13" font-weight="600" fill="#E6EDF3">git push origin main</text>
+    <text x="1262" y="23" text-anchor="end" class="mono" font-size="12" fill="#8B949E">status: 0</text>
+  </g>
+    <rect x="28" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-0" />
+<rect x="49" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-1" />
+<rect x="70" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-2" />
+<rect x="91" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-3" />
+<rect x="112" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-4" />
+<rect x="133" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-5" />
+<rect x="154" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-6" />
+<rect x="175" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-7" />
+<rect x="196" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-8" />
+<rect x="217" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-9" />
+<rect x="238" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-10" />
+<rect x="259" y="56" width="16" height="16" rx="2.5" fill="#192978" class="prog-sq p-11" />
+<rect x="280" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-12" />
+<rect x="301" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-13" />
+<rect x="322" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-14" />
+<rect x="343" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-15" />
+<rect x="364" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-16" />
+<rect x="385" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-17" />
+<rect x="406" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-18" />
+<rect x="427" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-19" />
+<rect x="448" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-20" />
+<rect x="469" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-21" />
+<rect x="490" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-22" />
+<rect x="511" y="56" width="16" height="16" rx="2.5" fill="#1A1AFF" class="prog-sq p-23" />
+<rect x="532" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-24" />
+<rect x="553" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-25" />
+<rect x="574" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-26" />
+<rect x="595" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-27" />
+<rect x="616" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-28" />
+<rect x="637" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-29" />
+<rect x="658" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-30" />
+<rect x="679" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-31" />
+<rect x="700" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-32" />
+<rect x="721" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-33" />
+<rect x="742" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-34" />
+<rect x="763" y="56" width="16" height="16" rx="2.5" fill="#4D6BFF" class="prog-sq p-35" />
+<rect x="784" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-36" />
+<rect x="805" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-37" />
+<rect x="826" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-38" />
+<rect x="847" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-39" />
+<rect x="868" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-40" />
+<rect x="889" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-41" />
+<rect x="910" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-42" />
+<rect x="931" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-43" />
+<rect x="952" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-44" />
+<rect x="973" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-45" />
+<rect x="994" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-46" />
+<rect x="1015" y="56" width="16" height="16" rx="2.5" fill="#7CC4FF" class="prog-sq p-47" />
+
+    <text x="1050" y="69" class="mono" font-size="13.5" font-weight="600" fill="#7CC4FF">Everything up-to-date</text>
+    <rect x="1236" y="57" width="8" height="14" rx="1.5" fill="#4D6BFF" class="cursor" />
+  
+</svg>

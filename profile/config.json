@@ -1,0 +1,130 @@
+{
+  "username": "HTien06-git",
+  "fullName": "Trương Hoàng Tiến",
+  "displayName": "HOANG TIEN",
+  "email": "truonghoangtien90@gmail.com",
+  "avatarPath": "profile/avatar.jpg",
+  "location": "TP. Hồ Chí Minh, Việt Nam",
+  "tagline": [
+    "Sinh viên năm 3 CNTT (Mạng máy tính & Truyền thông dữ liệu) tại ĐH Văn Hiến",
+    "Full-stack / AI / Web3 builder · TP. Hồ Chí Minh, Việt Nam"
+  ],
+  "about": [
+    {
+      "hash": "a9f4c12",
+      "branch": "HEAD -> main",
+      "tag": "latest",
+      "message": "Đang phát triển SenTrangHub (Supabase, Cloudflare R2, Zalo Mini App) & học SQL Server 2022 + Cisco CCNA/CCNP"
+    },
+    {
+      "hash": "7d3e810",
+      "branch": "active",
+      "tag": "active",
+      "message": "Xây dựng WIT-Gate (Bảo vệ AI & Honeypot) & thực hành lab Mạng máy tính, kiểm thử API Postman"
+    },
+    {
+      "hash": "4b1c509",
+      "branch": "built",
+      "tag": "built",
+      "message": "Ra mắt UniSynapse (Web3/AI, UniHackfest 2026), hiephoa-ai-gov (GovTech) & biet-doi-dtra-so"
+    },
+    {
+      "hash": "10a0001",
+      "branch": "init",
+      "tag": "init",
+      "message": "Bắt đầu hành trình CNTT tại ĐH Văn Hiến, kết hợp lập trình với chuyển đổi số công tác Đoàn – Hội"
+    }
+  ],
+  "techStack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Solana", "icon": "solana" },
+    { "name": "SQL Server", "icon": "sqlserver" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Cisco", "icon": "cisco" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Netlify", "icon": "netlify" },
+    { "name": "Render", "icon": "render" },
+    { "name": "Postman", "icon": "postman" }
+  ],
+  "projects": [
+    {
+      "id": "sentranghub",
+      "name": "SenTrangHub",
+      "repo": "SenTrangHub",
+      "description": "Nền tảng quản lý thành viên & hoạt động CLB tình nguyện Sen Trắng (Zalo Mini App)",
+      "url": "https://github.com/HTien06-git",
+      "language": "TypeScript",
+      "tags": ["Supabase", "Cloudflare R2", "Vercel"]
+    },
+    {
+      "id": "unisynapse",
+      "name": "UniSynapse",
+      "repo": "UniSynapse",
+      "description": "Nền tảng học thuật phi tập trung kết hợp Web3 & AI (UniHackfest 2026)",
+      "url": "https://unisynapse.netlify.app",
+      "language": "Rust",
+      "tags": ["Web3", "AI", "Netlify"]
+    },
+    {
+      "id": "hiephoa-ai-gov",
+      "name": "hiephoa-ai-gov",
+      "repo": "hiephoa-ai-gov",
+      "description": "Cổng thông tin & hỗ trợ hành chính công thông minh xã Hiệp Hòa",
+      "url": "https://hiephoa-ai-gov.vercel.app",
+      "language": "JavaScript",
+      "tags": ["GovTech", "AI", "Vercel"]
+    },
+    {
+      "id": "biet-doi-dtra-so",
+      "name": "biet-doi-dtra-so",
+      "repo": "biet-doi-dtra-so",
+      "description": "Web app trắc nghiệm trinh thám tương tác trực tuyến cho sự kiện sinh viên",
+      "url": "https://biet-doi-dtra-so.vercel.app",
+      "language": "JavaScript",
+      "tags": ["Interactive", "Web App", "Vercel"]
+    },
+    {
+      "id": "wit-gate",
+      "name": "WIT-Gate",
+      "repo": "WIT-Gate",
+      "description": "Nền tảng Bảo vệ AI & Honeypot Chủ động cho Doanh nghiệp",
+      "url": "https://wit-gate-portal-k91aml60w-ht-ien.vercel.app/",
+      "language": "Python",
+      "tags": ["AI Security", "Honeypot", "Vercel"]
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "sublabel": "@HTien06-git",
+      "url": "https://github.com/HTien06-git"
+    },
+    {
+      "id": "govtech",
+      "label": "Demo GovTech",
+      "sublabel": "hiephoa-ai-gov",
+      "url": "https://hiephoa-ai-gov.vercel.app"
+    },
+    {
+      "id": "unisynapse",
+      "label": "UniSynapse",
+      "sublabel": "Web3 & AI",
+      "url": "https://unisynapse.netlify.app"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "sublabel": "truonghoangtien90@gmail.com",
+      "url": "mailto:truonghoangtien90@gmail.com",
+      "autoFromGitHubEmail": true
+    }
+  ]
+}

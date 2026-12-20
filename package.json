@@ -1,0 +1,16 @@
+{
+  "name": "kai006tien",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dynamic Dark-Cyber pixel-square SVG GitHub Profile README for Truong Hoang Tien (kai006tien)",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "render": "node scripts/render.mjs",
+    "build": "node scripts/fetch.mjs && node scripts/render.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4"
+  }
+}
